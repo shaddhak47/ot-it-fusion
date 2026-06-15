@@ -1,0 +1,9 @@
+pandas
+chromadb
+pypdf
+ollama
+pydantic>=2
+sentence-transformers
+reportlab
+rich
+

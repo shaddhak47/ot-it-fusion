@@ -1,0 +1,31 @@
+timestamp,equipment_id,sensor_type,error_code,reading_value,unit,severity
+2026-06-15T08:00:00,PUMP-01,bearing_temperature,E-204: Bearing Overheat,94.8,C,HIGH
+2026-06-15T08:05:00,MOTOR-02,vibration,E-118: Vibration Threshold Exceeded,8.7,mm/s,HIGH
+2026-06-15T08:10:00,COMPRESSOR-03,lubrication_pressure,E-302: Lubrication Pressure Low,1.1,bar,CRITICAL
+2026-06-15T08:15:00,PUMP-01,discharge_pressure,E-411: Discharge Pressure Surge,12.9,bar,MEDIUM
+2026-06-15T08:20:00,MOTOR-02,winding_temperature,E-509: Motor Winding Temperature High,132.4,C,HIGH
+2026-06-15T08:25:00,COMPRESSOR-03,intake_filter_delta_p,E-617: Intake Filter Differential Pressure High,2.6,bar,MEDIUM
+2026-06-15T08:30:00,PUMP-01,seal_leak_rate,E-233: Mechanical Seal Leak Detected,18.2,ml/min,HIGH
+2026-06-15T08:35:00,MOTOR-02,current_imbalance,E-126: Phase Current Imbalance,14.5,percent,MEDIUM
+2026-06-15T08:40:00,COMPRESSOR-03,oil_temperature,E-278: Compressor Oil Temperature High,91.3,C,HIGH
+2026-06-15T08:45:00,PUMP-01,suction_pressure,E-412: Suction Pressure Low,0.7,bar,MEDIUM
+2026-06-15T08:50:00,MOTOR-02,bearing_temperature,E-204: Bearing Overheat,89.1,C,MEDIUM
+2026-06-15T08:55:00,COMPRESSOR-03,vibration,E-118: Vibration Threshold Exceeded,10.4,mm/s,CRITICAL
+2026-06-15T09:00:00,PUMP-01,lubrication_pressure,E-302: Lubrication Pressure Low,1.4,bar,HIGH
+2026-06-15T09:05:00,MOTOR-02,winding_temperature,E-509: Motor Winding Temperature High,118.6,C,MEDIUM
+2026-06-15T09:10:00,COMPRESSOR-03,discharge_pressure,E-411: Discharge Pressure Surge,15.8,bar,HIGH
+2026-06-15T09:15:00,PUMP-01,seal_leak_rate,E-233: Mechanical Seal Leak Detected,7.6,ml/min,LOW
+2026-06-15T09:20:00,MOTOR-02,current_imbalance,E-126: Phase Current Imbalance,22.1,percent,HIGH
+2026-06-15T09:25:00,COMPRESSOR-03,intake_filter_delta_p,E-617: Intake Filter Differential Pressure High,3.4,bar,HIGH
+2026-06-15T09:30:00,PUMP-01,suction_pressure,E-412: Suction Pressure Low,0.4,bar,HIGH
+2026-06-15T09:35:00,MOTOR-02,vibration,E-118: Vibration Threshold Exceeded,5.9,mm/s,MEDIUM
+2026-06-15T09:40:00,COMPRESSOR-03,oil_temperature,E-278: Compressor Oil Temperature High,84.7,C,MEDIUM
+2026-06-15T09:45:00,PUMP-01,bearing_temperature,E-204: Bearing Overheat,102.6,C,CRITICAL
+2026-06-15T09:50:00,MOTOR-02,winding_temperature,E-509: Motor Winding Temperature High,146.9,C,CRITICAL
+2026-06-15T09:55:00,COMPRESSOR-03,lubrication_pressure,E-302: Lubrication Pressure Low,0.8,bar,CRITICAL
+2026-06-15T10:00:00,PUMP-01,discharge_pressure,E-411: Discharge Pressure Surge,10.3,bar,LOW
+2026-06-15T10:05:00,MOTOR-02,current_imbalance,E-126: Phase Current Imbalance,8.2,percent,LOW
+2026-06-15T10:10:00,COMPRESSOR-03,intake_filter_delta_p,E-617: Intake Filter Differential Pressure High,1.9,bar,LOW
+2026-06-15T10:15:00,PUMP-01,suction_pressure,E-412: Suction Pressure Low,0.9,bar,LOW
+2026-06-15T10:20:00,MOTOR-02,bearing_temperature,E-204: Bearing Overheat,96.7,C,HIGH
+2026-06-15T10:25:00,COMPRESSOR-03,unknown_sensor,E-999: Unmapped Diagnostic Alarm,42.0,arb,LOW
